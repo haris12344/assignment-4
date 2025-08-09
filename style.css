@@ -1,0 +1,123 @@
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+}
+
+.google-acc{
+    color: white;
+    background-color: black;
+    width: 600px;
+    border: 1px solid rgba(128, 128, 128, 0.784);
+    padding: 14px;
+    margin:150px auto;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-around;
+}
+.image{
+    display: flex;
+    align-items: center;
+}
+.main-image{
+    height: 140px;
+    border-radius: 50%;
+
+}
+
+.blue-tick{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 18px;
+}
+
+.btn-follow{
+    margin-left: 20px;
+    background-color: rgb(44, 202, 202);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+}
+
+.btn-message{
+    background-color: rgb(69, 68, 68);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+}
+
+.contact-btn{
+    background-color: rgb(69, 68, 68);
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+.first-header{
+    font-weight: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.second-header{
+    font-weight: 10px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.third-header{
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.threads-btn{
+    color: white;
+    border: none;
+    border-radius: 10px;
+    align-items: center;
+    background-color: rgb(55, 55, 55);
+    margin-bottom: 6px;
+}
+
+.followers{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.gray{
+    color: gray;
+    font-size: 14px;
+}
+
+.white{
+    font-size: 14px;
+}
+
+.link{
+    align-items: center;
+    font-size: 14px;
+}
+
+.fifth-header{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+
+.followed-by{
+    margin-top: 15px;
+    font-size: 14px;
+    display: flex;
+    gap: 6px;
+
+}
